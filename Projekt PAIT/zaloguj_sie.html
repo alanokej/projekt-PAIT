@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinAnalytica | Logowanie</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="logowanie_rejestracja_styl.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="strona_glowna.html" class="logo">FIN<span class="blue">ANALTYICA.</span></a>
+        <div class="nav-buttons">
+            <a href="rejestracja.html" class="btn-primary">Załóż konto</a>
+        </div>
+    </nav>
+
+    <section class="auth-section">
+        <div class="auth-form-side">
+            <div class="auth-container">
+                <div class="auth-header">
+                    <span class="tagline">Witaj ponownie</span>
+                    <h1>Zaloguj się na konto</h1>
+                    <p>Wprowadź swoje dane, aby uzyskać dostęp do panelu</p>
+                </div>
+
+                <form class="auth-form" id="loginForm">
+                    <div class="form-group">
+                        <label for="email">Adres email</label>
+                        <input 
+                            type="email" 
+                            id="email" 
+                            name="email" 
+                            placeholder="nazwa@firma.pl" 
+                            required
+                            autocomplete="email"
+                        >
+                        <div class="error-message" id="emailError">Wprowadź poprawny adres email</div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Hasło</label>
+                        <div class="input-wrapper">
+                            <input 
+                                type="password" 
+                                id="password" 
+                                name="password" 
+                                placeholder="••••••••" 
+                                required
+                                autocomplete="current-password"
+                            >
+                            <button type="button" class="toggle-password" onclick="togglePassword('password')">
+                                Pokaż
+                            </button>
+                        </div>
+                        <div class="error-message" id="passwordError">Hasło jest wymagane</div>
+                    </div>
+
+                    <div class="form-options">
+                        <label class="checkbox-wrapper">
+                            <input type="checkbox" name="remember" id="remember">
+                            <span>Zapamiętaj mnie</span>
+                        </label>
+                        <a href="reset-hasla.html" class="forgot-link">Zapomniałeś hasła?</a>
+                    </div>
+
+                    <button type="submit" class="btn-submit" id="submitBtn">
+                        Zaloguj się
+                    </button>
+                </form>
+
+                <div class="auth-prompt">
+                    Nie masz jeszcze konta? <a href="rejestracja.html">Zarejestruj się</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="auth-visual-side">
+            <div class="visual-content">
+                <h2>Zarządzaj swoimi finansami efektywnie</h2>
+                <p>Dołącz do tysięcy ludzi, które już korzystają z naszego rozwiązania</p>
+
+                <div class="abstract-visual">
+                    <div class="visual-bar"></div>
+                    <div class="visual-bar"></div>
+                    <div class="visual-bar"></div>
+                    <div class="visual-bar"></div>
+                    <div class="visual-bar"></div>
+                    <div class="visual-line"></div>
+                    <div class="visual-dots">
+                        <div class="visual-dot"></div>
+                        <div class="visual-dot"></div>
+                        <div class="visual-dot"></div>
+                    </div>
+                </div>
+
+                <div class="stats-row">
+                    <div class="stat-item">
+                        <div class="number">10K+</div>
+                        <div class="label">Użytkowników</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="number">99.9%</div>
+                        <div class="label">Uptime</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="number">24/7</div>
+                        <div class="label">Wsparcie</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+</html>

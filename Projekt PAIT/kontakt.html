@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt | FinAnalytica</title>
+    <link rel="stylesheet" href="glowny_styl.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">FIN<span class="blue">ANALYTICA</span>.</div>
+        <ul class="nav-links">
+            <li><a href="strona_glowna.html">Strona główna</a></li>
+            <li><a href="#">Rozwiązania</a></li>
+            <li><a href="#">Dla Firm</a></li>
+            <li><a href="#">Cennik</a></li>
+        </ul>
+    </nav>
+
+    <main class="contact-page">
+        <div class="container">
+            <div class="contact-header">
+                <span class="tagline">Skontaktuj się z nami</span>
+                <h1>Porozmawiajmy o Twoich finansach</h1>
+                <p>Masz pytanie dotyczące platformy? Napisz do nas, a odpowiemy w ciągu 24 godzin.</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-form-wrapper">
+                    <form action="#" method="POST">
+                        <div class="form-group">
+                            <label for="name">Imię i Nazwisko</label>
+                            <input type="text" id="name" name="name" required placeholder="Jan Kowalski">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Adres e-mail</label>
+                            <input type="email" id="email" name="email" required placeholder="jan@firma.pl">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Temat</label>
+                            <select id="subject" name="subject">
+                                <option value="general">Ogólne zapytanie</option>
+                                <option value="demo">Prezentacja platformy</option>
+                                <option value="support">Wsparcie techniczne</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Wiadomość</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="Treść wiadomości..."></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary large">Wyślij wiadomość</button>
+                    </form>
+                </div>
+                <div class="contact-info">
+                    <div class="info-card">
+                        <h3>Dane kontaktowe</h3>
+                        <ul>
+                            <li><strong>Adres:</strong> ul. xxxxxxx xxx, 62-230 Witkowo</li>
+                            <li><strong>E-mail:</strong> <a href="mail">ufniarskialan@gmail.com</a></li>
+                            <li><strong>Telefon:</strong> <a href="tel">+48 666 666 666</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 FinAnalytica. Wszystkie prawa zastrzeżone.</p>
+            <ul class="footer-links">
+                <li><a href="polityka_prywatnosci.html">Polityka prywatności</a></li>
+                <li><a href="#">Dokumentacja API</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+            </ul>
+        </div>
+    </footer>
+
+</body>
+</html>

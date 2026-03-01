@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinAnalytica | Rejestracja</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="logowanie_rejestracja_styl.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="strona_glowna.html" class="logo">FIN<span class="blue">ANALYTICA.</span></a>
+        <div class="nav-buttons">
+            <a href="zaloguj_sie.html" class="btn-secondary">Zaloguj się</a>
+        </div>
+    </nav>
+
+    <section class="auth-section">
+        <div class="auth-form-side">
+            <div class="auth-container">
+                <div class="auth-header">
+                    <span class="tagline">Dołącz do nas</span>
+                    <h1>Utwórz nowe konto</h1>
+                    <p>Wypełnij formularz, aby rozpocząć korzystanie z platformy</p>
+                </div>
+
+                <form class="auth-form" id="registerForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName">Imię <span class="required">*</span></label>
+                            <input 
+                                type="text" 
+                                id="firstName" 
+                                name="firstName" 
+                                placeholder="Jan" 
+                                required
+                                autocomplete="given-name"
+                            >
+                            <div class="error-message" id="firstNameError">Imię jest wymagane</div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="lastName">Nazwisko <span class="required">*</span></label>
+                            <input 
+                                type="text" 
+                                id="lastName" 
+                                name="lastName" 
+                                placeholder="Kowalski" 
+                                required
+                                autocomplete="family-name"
+                            >
+                            <div class="error-message" id="lastNameError">Nazwisko jest wymagane</div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Adres email <span class="required">*</span></label>
+                        <input 
+                            type="email" 
+                            id="email" 
+                            name="email" 
+                            placeholder="nazwa@firma.pl" 
+                            required
+                            autocomplete="email"
+                        >
+                        <div class="error-message" id="emailError">Wprowadź poprawny adres email</div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Hasło <span class="required">*</span></label>
+                        <div class="input-wrapper">
+                            <input 
+                                type="password" 
+                                id="password" 
+                                name="password" 
+                                placeholder="Min. 8 znaków" 
+                                required
+                                autocomplete="new-password"
+                            >
+                            <button type="button" class="toggle-password" onclick="togglePassword('password')">
+                                Pokaż
+                            </button>
+                        </div>
+                        <div class="password-strength">
+                            <div class="strength-bar">
+                                <div class="strength-fill" id="strengthFill"></div>
+                            </div>
+                            <span class="strength-text" id="strengthText"></span>
+                        </div>
+                        <div class="error-message" id="passwordError">Hasło musi mieć min. 8 znaków</div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="confirmPassword">Powtórz hasło <span class="required">*</span></label>
+                        <div class="input-wrapper">
+                            <input 
+                                type="password" 
+                                id="confirmPassword" 
+                                name="confirmPassword" 
+                                placeholder="Powtórz hasło" 
+                                required
+                                autocomplete="new-password"
+                            >
+                            <button type="button" class="toggle-password" onclick="togglePassword('confirmPassword')">
+                                Pokaż
+                            </button>
+                        </div>
+                        <div class="error-message" id="confirmPasswordError">Hasła nie są identyczne</div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="checkbox-wrapper">
+                            <input type="checkbox" name="terms" id="terms" required>
+                            <span>Akceptuję <a href="regulamin.html">Regulamin</a> oraz <a href="polityka_prywatnosci.html">Politykę Prywatności</a></span>
+                        </label>
+                        <div class="error-message" id="termsError">Musisz zaakceptować regulamin</div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="checkbox-wrapper">
+                            <input type="checkbox" name="newsletter" id="newsletter">
+                            <span>Chcę otrzymywać newsletter z nowościami i promocjami</span>
+                        </label>
+                    </div>
+
+                    <button type="submit" class="btn-submit" id="submitBtn">
+                        Utwórz konto
+                    </button>
+                </form>
+
+                <div class="auth-prompt">
+                    Masz już konto? <a href="zaloguj_sie.html">Zaloguj się</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="auth-visual-side">
+            <div class="visual-content">
+                <h2>Zacznij w kilka minut</h2>
+                <p>Dołącz do społeczności i odkryj nowe możliwości</p>
+
+                <div class="abstract-visual">
+                    <div class="visual-bar"></div>
+                    <div class="visual-bar"></div>
+                    <div class="visual-bar"></div>
+                    <div class="visual-bar"></div>
+                    <div class="visual-bar"></div>
+                    <div class="visual-line"></div>
+                    <div class="visual-dots">
+                        <div class="visual-dot"></div>
+                        <div class="visual-dot"></div>
+                        <div class="visual-dot"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
